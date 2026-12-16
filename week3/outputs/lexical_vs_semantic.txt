@@ -1,0 +1,12 @@
+Lexical (exact words) vs semantic (SIMULATED toy embedder) for two paraphrases
+
+P1: query = 'How do I handle finances for my fledgling company?'
+    expected semantic match: W01 - Budgeting for Early-Stage Ventures
+    LEXICAL : score for W01 = 0.00 (shared words: none); top = none (every document scores 0); rank of W01 = not retrieved (score 0, no shared word)
+    SEMANTIC: score for W01 = 0.632; top = W01 (0.632); rank of W01 = 1
+
+P2: query = 'Ways to relax and reduce anxiety before tests'
+    expected semantic match: W05 - Mindful Stress Management for Students
+    LEXICAL : score for W05 = 0.00 (shared words: none); top = W08 (0.20, shared: ['reduce']); rank of W05 = not retrieved (score 0, no shared word)
+    SEMANTIC: score for W05 = 0.904; top = W05 (0.904); rank of W05 = 1
+

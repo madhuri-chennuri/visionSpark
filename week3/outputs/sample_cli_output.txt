@@ -1,0 +1,17 @@
+$ python search_cli.py "how to speak to a crowd without fear"
+[index model: toy-concept-embedder-v1 | SIMULATED embeddings]
+1.000  W06  Confident Public Speaking  [Communication, 2026-04-09]
+
+$ python search_cli.py "relax and reduce anxiety" --category Finance
+[index model: toy-concept-embedder-v1 | SIMULATED embeddings]
+No sufficiently relevant workshop found. (best score 0.0)
+
+$ python search_cli.py "relax and reduce anxiety" --from 2026-04-01
+[index model: toy-concept-embedder-v1 | SIMULATED embeddings]
+0.849  W05  Mindful Stress Management for Students  [Wellbeing, 2026-04-02]
+0.447  W08  Composting and Zero-Waste Living  [Sustainability, 2026-04-23]
+
+$ python search_cli.py "best biryani restaurant in Hyderabad"
+[index model: toy-concept-embedder-v1 | SIMULATED embeddings]
+No sufficiently relevant workshop found. (best score 0.0)
+

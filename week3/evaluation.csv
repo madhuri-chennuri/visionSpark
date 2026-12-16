@@ -1,0 +1,12 @@
+query_id,split,query_type,query,expected_top_id,expected_display,semantic_top_id,semantic_top_score,semantic_display,semantic_status,lexical_top_id,lexical_top_score,lexical_display,lexical_status
+DQ1,dev,relevant,teach me to make charts from data with code,W02,True,W02,1.0,True,PASS,W02,0.4,True,PASS
+DQ2,dev,relevant,how to speak to a crowd without fear,W06,True,W06,1.0,True,PASS,,0.0,False,FAIL
+DQ3,dev,relevant,taking photos of people using sunlight,W04,True,W04,0.9623,True,PASS,,0.0,False,FAIL
+DQ4,dev,unrelated,best biryani restaurant in Hyderabad,,False,W01,0.0,False,PASS,,0.0,False,PASS
+TQ1,test,relevant,learning to trust and verify chatbot output,W03,True,W03,1.0,True,PASS,W03,0.2,True,PASS
+TQ2,test,relevant,planning the cash I need for my small business,W01,True,W01,0.8333,True,PASS,W01,0.2,True,PASS
+TQ3,test,relevant,designing the look of a phone application,W07,True,W07,0.982,True,PASS,W07,0.25,True,PASS
+TQ4,test,relevant,start a worm bin and cut down my garbage,W08,True,W08,1.0,True,PASS,W08,0.3333,True,PASS
+TQ5,test,relevant,ways to sleep better and feel less anxious,W05,True,W05,0.9487,True,PASS,W05,0.1667,True,PASS
+TQ6,test,unrelated,who won the cricket match yesterday,,False,W01,0.0,False,PASS,,0.0,False,PASS
+TQ7,test,unrelated,how to train a puppy to stay calm at home,,False,W05,0.9487,True,FAIL,W05,0.4,True,FAIL

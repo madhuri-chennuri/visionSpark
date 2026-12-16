@@ -1,0 +1,30 @@
+[
+  {
+    "id": "DQ1",
+    "query": "teach me to make charts from data with code",
+    "type": "relevant",
+    "expected_top_id": "W02",
+    "expected_display": true
+  },
+  {
+    "id": "DQ2",
+    "query": "how to speak to a crowd without fear",
+    "type": "relevant",
+    "expected_top_id": "W06",
+    "expected_display": true
+  },
+  {
+    "id": "DQ3",
+    "query": "taking photos of people using sunlight",
+    "type": "relevant",
+    "expected_top_id": "W04",
+    "expected_display": true
+  },
+  {
+    "id": "DQ4",
+    "query": "best biryani restaurant in Hyderabad",
+    "type": "unrelated",
+    "expected_top_id": null,
+    "expected_display": false
+  }
+]

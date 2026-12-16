@@ -1,0 +1,51 @@
+[
+  {
+    "id": "TQ1",
+    "query": "learning to trust and verify chatbot output",
+    "type": "relevant",
+    "expected_top_id": "W03",
+    "expected_display": true
+  },
+  {
+    "id": "TQ2",
+    "query": "planning the cash I need for my small business",
+    "type": "relevant",
+    "expected_top_id": "W01",
+    "expected_display": true
+  },
+  {
+    "id": "TQ3",
+    "query": "designing the look of a phone application",
+    "type": "relevant",
+    "expected_top_id": "W07",
+    "expected_display": true
+  },
+  {
+    "id": "TQ4",
+    "query": "start a worm bin and cut down my garbage",
+    "type": "relevant",
+    "expected_top_id": "W08",
+    "expected_display": true
+  },
+  {
+    "id": "TQ5",
+    "query": "ways to sleep better and feel less anxious",
+    "type": "relevant",
+    "expected_top_id": "W05",
+    "expected_display": true
+  },
+  {
+    "id": "TQ6",
+    "query": "who won the cricket match yesterday",
+    "type": "unrelated",
+    "expected_top_id": null,
+    "expected_display": false
+  },
+  {
+    "id": "TQ7",
+    "query": "how to train a puppy to stay calm at home",
+    "type": "unrelated",
+    "expected_top_id": null,
+    "expected_display": false
+  }
+]

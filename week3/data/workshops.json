@@ -1,0 +1,18 @@
+[
+  {"id": "W01", "title": "Budgeting for Early-Stage Ventures", "category": "Finance", "date": "2026-03-05",
+   "description": "Learn to forecast cash flow, track expenses and plan the runway for a new startup."},
+  {"id": "W02", "title": "Hands-On Python for Data Analysis", "category": "Programming", "date": "2026-03-12",
+   "description": "Clean spreadsheets, explore datasets and build charts using Python and pandas."},
+  {"id": "W03", "title": "Prompting and Using AI Assistants Effectively", "category": "AI", "date": "2026-03-19",
+   "description": "Write clear prompts, check chatbot answers and use language models safely at work."},
+  {"id": "W04", "title": "Portrait Photography with Natural Light", "category": "Creative Arts", "date": "2026-03-26",
+   "description": "Compose portraits, control exposure and edit images shot with window light."},
+  {"id": "W05", "title": "Mindful Stress Management for Students", "category": "Wellbeing", "date": "2026-04-02",
+   "description": "Practise breathing, meditation and sleep habits to stay calm during exams."},
+  {"id": "W06", "title": "Confident Public Speaking", "category": "Communication", "date": "2026-04-09",
+   "description": "Overcome stage fright, structure a talk and engage an audience."},
+  {"id": "W07", "title": "Designing Mobile App Screens", "category": "Design", "date": "2026-04-16",
+   "description": "Sketch wireframes, choose colours and typography, and test the usability of app interfaces."},
+  {"id": "W08", "title": "Composting and Zero-Waste Living", "category": "Sustainability", "date": "2026-04-23",
+   "description": "Reduce household rubbish, start a compost bin and recycle responsibly."}
+]

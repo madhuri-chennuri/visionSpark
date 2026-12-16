@@ -1,0 +1,19 @@
+EXERCISE (vector spaces): query Q = (4, 4), candidates {'A': (1, 1), 'B': (4, 1), 'C': (1, 5)}
+point vector    cosine(Q,.)   euclid(Q,.) 
+A     (1, 1)    1.0000        4.2426      
+B     (4, 1)    0.8575        3.0000      
+C     (1, 5)    0.8321        3.1623      
+Closest by cosine similarity (highest): A
+Closest by Euclidean distance (lowest): B
+A points in exactly the same direction as Q (angle 0) but is short, so it is FAR in Euclidean terms.
+B is nearer to Q in absolute position but points in a different direction, so cosine ranks it lower.
+Cosine compares direction (topic); Euclidean also compares magnitude (length).
+
+EXERCISE (cosine similarity): (1,0)·(1,1)=1, |(1,0)|=1, |(1,1)|=sqrt(2) -> 1/sqrt(2)
+pair                  cosine    euclid    
+(1, 0) vs (1, 1)      0.7071    1.0000    
+(1, 0) vs (0, 1)      0.0000    1.4142    
+(1, 1) vs (0, 1)      0.7071    1.0000    
+(1,0) vs (1,1): 0.7071 -> 45 degrees apart, partly similar.
+(1,0) vs (0,1): 0.0000 -> 90 degrees apart (orthogonal), no similarity.
+So (1,1) is more similar to (1,0) than (0,1) is.
