@@ -1,0 +1,5 @@
+# Offline/mock mode (default) uses the Python standard library only - no packages required.
+# Python 3.9+ is required.
+#
+# OPTIONAL, only for --mode live (real model calls, not used in the submitted results):
+# anthropic>=0.40

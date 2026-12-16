@@ -1,0 +1,112 @@
+[
+  {
+    "id": "F01",
+    "message": "I want to book the chemistry lab for Thursday afternoon.",
+    "faults": [
+      "empty",
+      "ok"
+    ],
+    "expected_status": "ok",
+    "expected_category": "laboratory",
+    "expected_attempts": 2
+  },
+  {
+    "id": "F02",
+    "message": "I want to book the chemistry lab for Thursday afternoon.",
+    "faults": [
+      "malformed",
+      "ok"
+    ],
+    "expected_status": "ok",
+    "expected_category": "laboratory",
+    "expected_attempts": 2
+  },
+  {
+    "id": "F03",
+    "message": "I want to book the chemistry lab for Thursday afternoon.",
+    "faults": [
+      "invalid_category",
+      "ok"
+    ],
+    "expected_status": "ok",
+    "expected_category": "laboratory",
+    "expected_attempts": 2
+  },
+  {
+    "id": "F04",
+    "message": "I want to book the chemistry lab for Thursday afternoon.",
+    "faults": [
+      "missing_field",
+      "ok"
+    ],
+    "expected_status": "ok",
+    "expected_category": "laboratory",
+    "expected_attempts": 2
+  },
+  {
+    "id": "F05",
+    "message": "I want to book the chemistry lab for Thursday afternoon.",
+    "faults": [
+      "bad_confidence",
+      "ok"
+    ],
+    "expected_status": "ok",
+    "expected_category": "laboratory",
+    "expected_attempts": 2
+  },
+  {
+    "id": "F06",
+    "message": "I want to book the chemistry lab for Thursday afternoon.",
+    "faults": [
+      "prose_wrapped",
+      "ok"
+    ],
+    "expected_status": "ok",
+    "expected_category": "laboratory",
+    "expected_attempts": 2
+  },
+  {
+    "id": "F07",
+    "message": "I want to book the chemistry lab for Thursday afternoon.",
+    "faults": [
+      "exception",
+      "ok"
+    ],
+    "expected_status": "ok",
+    "expected_category": "laboratory",
+    "expected_attempts": 2
+  },
+  {
+    "id": "F08",
+    "message": "I want to book the chemistry lab for Thursday afternoon.",
+    "faults": [
+      "empty",
+      "empty"
+    ],
+    "expected_status": "error",
+    "expected_reason_code": "EMPTY_RESPONSE",
+    "expected_attempts": 2
+  },
+  {
+    "id": "F09",
+    "message": "I want to book the chemistry lab for Thursday afternoon.",
+    "faults": [
+      "invalid_category",
+      "invalid_category"
+    ],
+    "expected_status": "error",
+    "expected_reason_code": "INVALID_CATEGORY",
+    "expected_attempts": 2
+  },
+  {
+    "id": "F10",
+    "message": "I want to book the chemistry lab for Thursday afternoon.",
+    "faults": [
+      "malformed",
+      "malformed"
+    ],
+    "expected_status": "error",
+    "expected_reason_code": "MALFORMED_JSON",
+    "expected_attempts": 2
+  }
+]
