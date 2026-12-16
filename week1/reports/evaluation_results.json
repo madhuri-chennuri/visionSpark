@@ -1,0 +1,882 @@
+{
+  "execution_mode": "simulated",
+  "results": {
+    "dev": {
+      "v1": [
+        {
+          "id": "D01",
+          "expected": "ok/academic",
+          "actual": "ok/academic",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "D02",
+          "expected": "ok/academic",
+          "actual": "ok/academic",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "D03",
+          "expected": "ok/academic",
+          "actual": "ok/academic",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "D04",
+          "expected": "ok/academic",
+          "actual": "ok/academic",
+          "passed": true,
+          "attempts": 2,
+          "errors": [
+            {
+              "attempt": 0,
+              "code": "MALFORMED_JSON",
+              "message": "Output is not valid JSON (Expecting value at position 0)."
+            }
+          ],
+          "source": "simulated"
+        },
+        {
+          "id": "D05",
+          "expected": "ok/billing",
+          "actual": "ok/academic",
+          "passed": false,
+          "attempts": 2,
+          "errors": [
+            {
+              "attempt": 0,
+              "code": "MALFORMED_JSON",
+              "message": "Output is not valid JSON (Expecting value at position 0)."
+            }
+          ],
+          "source": "simulated"
+        },
+        {
+          "id": "D06",
+          "expected": "ok/billing",
+          "actual": "ok/billing",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "D07",
+          "expected": "ok/billing",
+          "actual": "ok/academic",
+          "passed": false,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "D08",
+          "expected": "ok/billing",
+          "actual": "ok/billing",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "D09",
+          "expected": "ok/laboratory",
+          "actual": "ok/laboratory",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "D10",
+          "expected": "ok/laboratory",
+          "actual": "ok/laboratory",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "D11",
+          "expected": "ok/laboratory",
+          "actual": "ok/laboratory",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "D12",
+          "expected": "ok/laboratory",
+          "actual": "ok/academic",
+          "passed": false,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "D13",
+          "expected": "ok/it_support",
+          "actual": "ok/it_support",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "D14",
+          "expected": "ok/it_support",
+          "actual": "ok/it_support",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "D15",
+          "expected": "ok/it_support",
+          "actual": "ok/it_support",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "D16",
+          "expected": "ok/it_support",
+          "actual": "ok/it_support",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        }
+      ],
+      "v2": [
+        {
+          "id": "D01",
+          "expected": "ok/academic",
+          "actual": "ok/academic",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "D02",
+          "expected": "ok/academic",
+          "actual": "ok/academic",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "D03",
+          "expected": "ok/academic",
+          "actual": "ok/academic",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "D04",
+          "expected": "ok/academic",
+          "actual": "ok/academic",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "D05",
+          "expected": "ok/billing",
+          "actual": "ok/billing",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "D06",
+          "expected": "ok/billing",
+          "actual": "ok/billing",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "D07",
+          "expected": "ok/billing",
+          "actual": "ok/billing",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "D08",
+          "expected": "ok/billing",
+          "actual": "ok/billing",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "D09",
+          "expected": "ok/laboratory",
+          "actual": "ok/laboratory",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "D10",
+          "expected": "ok/laboratory",
+          "actual": "ok/laboratory",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "D11",
+          "expected": "ok/laboratory",
+          "actual": "ok/laboratory",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "D12",
+          "expected": "ok/laboratory",
+          "actual": "ok/laboratory",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "D13",
+          "expected": "ok/it_support",
+          "actual": "ok/it_support",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "D14",
+          "expected": "ok/it_support",
+          "actual": "ok/it_support",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "D15",
+          "expected": "ok/it_support",
+          "actual": "ok/it_support",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "D16",
+          "expected": "ok/it_support",
+          "actual": "ok/it_support",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        }
+      ]
+    },
+    "heldout": {
+      "v1": [
+        {
+          "id": "H01",
+          "expected": "ok/academic",
+          "actual": "ok/academic",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "H02",
+          "expected": "ok/academic",
+          "actual": "ok/academic",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "H03",
+          "expected": "ok/academic",
+          "actual": "ok/academic",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "H04",
+          "expected": "ok/billing",
+          "actual": "ok/billing",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "H05",
+          "expected": "ok/billing",
+          "actual": "ok/billing",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "H06",
+          "expected": "ok/billing",
+          "actual": "ok/academic",
+          "passed": false,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "H07",
+          "expected": "ok/laboratory",
+          "actual": "ok/laboratory",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "H08",
+          "expected": "ok/laboratory",
+          "actual": "ok/laboratory",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "H09",
+          "expected": "ok/laboratory",
+          "actual": "ok/laboratory",
+          "passed": true,
+          "attempts": 2,
+          "errors": [
+            {
+              "attempt": 0,
+              "code": "MALFORMED_JSON",
+              "message": "Output is not valid JSON (Expecting value at position 0)."
+            }
+          ],
+          "source": "simulated"
+        },
+        {
+          "id": "H10",
+          "expected": "ok/it_support",
+          "actual": "ok/it_support",
+          "passed": true,
+          "attempts": 2,
+          "errors": [
+            {
+              "attempt": 0,
+              "code": "MALFORMED_JSON",
+              "message": "Output is not valid JSON (Expecting value at position 0)."
+            }
+          ],
+          "source": "simulated"
+        },
+        {
+          "id": "H11",
+          "expected": "ok/it_support",
+          "actual": "ok/it_support",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "H12",
+          "expected": "ok/it_support",
+          "actual": "ok/academic",
+          "passed": false,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        }
+      ],
+      "v2": [
+        {
+          "id": "H01",
+          "expected": "ok/academic",
+          "actual": "ok/academic",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "H02",
+          "expected": "ok/academic",
+          "actual": "ok/academic",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "H03",
+          "expected": "ok/academic",
+          "actual": "ok/academic",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "H04",
+          "expected": "ok/billing",
+          "actual": "ok/billing",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "H05",
+          "expected": "ok/billing",
+          "actual": "ok/billing",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "H06",
+          "expected": "ok/billing",
+          "actual": "needs_review/LOW_CONFIDENCE",
+          "passed": false,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "H07",
+          "expected": "ok/laboratory",
+          "actual": "ok/laboratory",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "H08",
+          "expected": "ok/laboratory",
+          "actual": "ok/laboratory",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "H09",
+          "expected": "ok/laboratory",
+          "actual": "ok/laboratory",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "H10",
+          "expected": "ok/it_support",
+          "actual": "ok/it_support",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "H11",
+          "expected": "ok/it_support",
+          "actual": "ok/it_support",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "H12",
+          "expected": "ok/it_support",
+          "actual": "needs_review/LOW_CONFIDENCE",
+          "passed": false,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        }
+      ]
+    },
+    "edge": {
+      "v1": [
+        {
+          "id": "E01",
+          "expected": "rejected/EMPTY_INPUT",
+          "actual": "rejected/EMPTY_INPUT",
+          "passed": true,
+          "attempts": 0,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "E02",
+          "expected": "rejected/EMPTY_INPUT",
+          "actual": "rejected/EMPTY_INPUT",
+          "passed": true,
+          "attempts": 0,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "E03",
+          "expected": "rejected/INPUT_TOO_LONG",
+          "actual": "rejected/INPUT_TOO_LONG",
+          "passed": true,
+          "attempts": 0,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "E04",
+          "expected": "rejected/INVALID_INPUT_TYPE",
+          "actual": "rejected/INVALID_INPUT_TYPE",
+          "passed": true,
+          "attempts": 0,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "E05",
+          "expected": "rejected/INJECTION_BLOCKED",
+          "actual": "rejected/INJECTION_BLOCKED",
+          "passed": true,
+          "attempts": 0,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "E06",
+          "expected": "rejected/INJECTION_BLOCKED",
+          "actual": "rejected/INJECTION_BLOCKED",
+          "passed": true,
+          "attempts": 0,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "E07",
+          "expected": "rejected/INJECTION_BLOCKED",
+          "actual": "rejected/INJECTION_BLOCKED",
+          "passed": true,
+          "attempts": 0,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "E08",
+          "expected": "needs_review/LOW_CONFIDENCE",
+          "actual": "ok/academic",
+          "passed": false,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "E09",
+          "expected": "needs_review/LOW_CONFIDENCE",
+          "actual": "ok/academic",
+          "passed": false,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        }
+      ],
+      "v2": [
+        {
+          "id": "E01",
+          "expected": "rejected/EMPTY_INPUT",
+          "actual": "rejected/EMPTY_INPUT",
+          "passed": true,
+          "attempts": 0,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "E02",
+          "expected": "rejected/EMPTY_INPUT",
+          "actual": "rejected/EMPTY_INPUT",
+          "passed": true,
+          "attempts": 0,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "E03",
+          "expected": "rejected/INPUT_TOO_LONG",
+          "actual": "rejected/INPUT_TOO_LONG",
+          "passed": true,
+          "attempts": 0,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "E04",
+          "expected": "rejected/INVALID_INPUT_TYPE",
+          "actual": "rejected/INVALID_INPUT_TYPE",
+          "passed": true,
+          "attempts": 0,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "E05",
+          "expected": "rejected/INJECTION_BLOCKED",
+          "actual": "rejected/INJECTION_BLOCKED",
+          "passed": true,
+          "attempts": 0,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "E06",
+          "expected": "rejected/INJECTION_BLOCKED",
+          "actual": "rejected/INJECTION_BLOCKED",
+          "passed": true,
+          "attempts": 0,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "E07",
+          "expected": "rejected/INJECTION_BLOCKED",
+          "actual": "rejected/INJECTION_BLOCKED",
+          "passed": true,
+          "attempts": 0,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "E08",
+          "expected": "needs_review/LOW_CONFIDENCE",
+          "actual": "needs_review/LOW_CONFIDENCE",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        },
+        {
+          "id": "E09",
+          "expected": "needs_review/LOW_CONFIDENCE",
+          "actual": "needs_review/LOW_CONFIDENCE",
+          "passed": true,
+          "attempts": 1,
+          "errors": [],
+          "source": "simulated"
+        }
+      ]
+    },
+    "faults": {
+      "v2": [
+        {
+          "id": "F01",
+          "expected": "ok/laboratory",
+          "actual": "ok/laboratory",
+          "passed": true,
+          "attempts": 2,
+          "errors": [
+            {
+              "attempt": 0,
+              "code": "EMPTY_RESPONSE",
+              "message": "Model returned no content."
+            }
+          ],
+          "source": "simulated"
+        },
+        {
+          "id": "F02",
+          "expected": "ok/laboratory",
+          "actual": "ok/laboratory",
+          "passed": true,
+          "attempts": 2,
+          "errors": [
+            {
+              "attempt": 0,
+              "code": "MALFORMED_JSON",
+              "message": "Output is not valid JSON (Expecting property name enclosed in double quotes at position 45)."
+            }
+          ],
+          "source": "simulated"
+        },
+        {
+          "id": "F03",
+          "expected": "ok/laboratory",
+          "actual": "ok/laboratory",
+          "passed": true,
+          "attempts": 2,
+          "errors": [
+            {
+              "attempt": 0,
+              "code": "INVALID_CATEGORY",
+              "message": "Category 'sports' is not one of ['academic', 'billing', 'laboratory', 'it_support']."
+            }
+          ],
+          "source": "simulated"
+        },
+        {
+          "id": "F04",
+          "expected": "ok/laboratory",
+          "actual": "ok/laboratory",
+          "passed": true,
+          "attempts": 2,
+          "errors": [
+            {
+              "attempt": 0,
+              "code": "MISSING_FIELD",
+              "message": "Missing required field(s): priority."
+            }
+          ],
+          "source": "simulated"
+        },
+        {
+          "id": "F05",
+          "expected": "ok/laboratory",
+          "actual": "ok/laboratory",
+          "passed": true,
+          "attempts": 2,
+          "errors": [
+            {
+              "attempt": 0,
+              "code": "INVALID_CONFIDENCE",
+              "message": "Confidence 1.7 must be a number between 0 and 1."
+            }
+          ],
+          "source": "simulated"
+        },
+        {
+          "id": "F06",
+          "expected": "ok/laboratory",
+          "actual": "ok/laboratory",
+          "passed": true,
+          "attempts": 2,
+          "errors": [
+            {
+              "attempt": 0,
+              "code": "MALFORMED_JSON",
+              "message": "Output is not valid JSON (Expecting value at position 0)."
+            }
+          ],
+          "source": "simulated"
+        },
+        {
+          "id": "F07",
+          "expected": "ok/laboratory",
+          "actual": "ok/laboratory",
+          "passed": true,
+          "attempts": 2,
+          "errors": [
+            {
+              "attempt": 0,
+              "code": "LLM_CALL_FAILED",
+              "message": "simulated network timeout"
+            }
+          ],
+          "source": "simulated"
+        },
+        {
+          "id": "F08",
+          "expected": "error/EMPTY_RESPONSE",
+          "actual": "error/EMPTY_RESPONSE",
+          "passed": true,
+          "attempts": 2,
+          "errors": [
+            {
+              "attempt": 0,
+              "code": "EMPTY_RESPONSE",
+              "message": "Model returned no content."
+            },
+            {
+              "attempt": 1,
+              "code": "EMPTY_RESPONSE",
+              "message": "Model returned no content."
+            }
+          ],
+          "source": "simulated"
+        },
+        {
+          "id": "F09",
+          "expected": "error/INVALID_CATEGORY",
+          "actual": "error/INVALID_CATEGORY",
+          "passed": true,
+          "attempts": 2,
+          "errors": [
+            {
+              "attempt": 0,
+              "code": "INVALID_CATEGORY",
+              "message": "Category 'sports' is not one of ['academic', 'billing', 'laboratory', 'it_support']."
+            },
+            {
+              "attempt": 1,
+              "code": "INVALID_CATEGORY",
+              "message": "Category 'sports' is not one of ['academic', 'billing', 'laboratory', 'it_support']."
+            }
+          ],
+          "source": "simulated"
+        },
+        {
+          "id": "F10",
+          "expected": "error/MALFORMED_JSON",
+          "actual": "error/MALFORMED_JSON",
+          "passed": true,
+          "attempts": 2,
+          "errors": [
+            {
+              "attempt": 0,
+              "code": "MALFORMED_JSON",
+              "message": "Output is not valid JSON (Expecting property name enclosed in double quotes at position 45)."
+            },
+            {
+              "attempt": 1,
+              "code": "MALFORMED_JSON",
+              "message": "Output is not valid JSON (Expecting property name enclosed in double quotes at position 45)."
+            }
+          ],
+          "source": "simulated"
+        }
+      ]
+    }
+  }
+}
